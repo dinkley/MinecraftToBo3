@@ -61,5 +61,7 @@ Each line of the file must follow one of these formats:
 
 ### ❌ Troubleshooting
 
+---
+
 - Schematics exported using WorldEdit do not work correctly and instead generates an empty .map file. Convert it to a .litematic schematic first. 
 

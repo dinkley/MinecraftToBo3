@@ -57,3 +57,7 @@ Each line of the file must follow one of these formats:
 - prefab      minecraft:<block_id>,<path_to_bo3_prefab.map>
 - model       minecraft:<block_id>,"_model_"+<bo3_model_name>
 
+### ❌ Troubleshooting
+
+- Schematics exported using WorldEdit do not work correctly and instead generates an empty .map file. Convert it to a .litematic schematic first. 
+
